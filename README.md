@@ -49,3 +49,7 @@ git clone https://github.com/Yaasosu/Yaso_Su-Niri-Dots.git && cd Yaso_Su-Niri-Do
 
 - [niri](https://github.com/YaLTeR/niri) — YaLTeR
 - [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell) — AvengeMedia
+
+## Notes
+
+- [Скиллы и MCP](neural-skills-mcp.md)
